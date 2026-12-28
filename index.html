@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Défi Mathicœur</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Jeu de révision de mathématiques pour le collège, sur le thème d'une station de ski. L'élève choisit une piste sur le plan illustré, fait les exercices interactifs (calcul mental, numération, angles, décimaux, droites graduées, tables), puis résout une énigme finale. Pensé pour iPad.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mathicœur">
+<meta name="theme-color" content="#14231d">
+<link rel="apple-touch-icon" href="img/icone.png">
+<link rel="icon" href="img/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Caveat:wght@700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="scene"></div>
+<canvas id="neige" aria-hidden="true"></canvas>
+<header id="barre"></header>
+<main id="vue" tabindex="-1"></main>
+<div id="glisse" aria-hidden="true"><img src="img/ecureuil.webp" alt=""></div>
+<div id="fenetres"></div>
+<canvas id="confettis" aria-hidden="true"></canvas>
+<noscript>Cette application a besoin de JavaScript.</noscript>
+<script src="js/socle.js"></script>
+<script src="js/figures.js"></script>
+<script src="js/briques.js"></script>
+<script src="js/angles.js"></script>
+<script src="js/decimaux.js"></script>
+<script src="js/fractions.js"></script>
+<script src="js/voyage.js"></script>
+<script src="js/pistes.js"></script>
+<script src="js/station.js"></script>
+</body>
+</html>
